@@ -33,10 +33,10 @@ const EXPERIENCES: ExperienceItem[] = [
   {
     company: "AIS Thailand",
     role: "Software Development Intern",
-    period: "Incoming June 2026",
+    period: "June 2026 - Now",
     description:
-      "Upcoming role at one of Thailand's leading telecom and tech companies. Will be working within the software engineering division.",
-    upcoming: true,
+      "Current role at one of Thailand's leading telecom and tech companies, working within the software development division.",
+    upcoming: false,
   },
 ];
 
