@@ -32,10 +32,10 @@ const EXPERIENCES: ExperienceItem[] = [
   },
   {
     company: "AIS Thailand",
-    role: "Software Development Intern",
-    period: "June 2026 - Now",
+    role: "The Bloom Intern - DevOps / Platform Engineering",
+    period: "June 2026 - August 2026",
     description:
-      "Current role at one of Thailand's leading telecom and tech companies, working within the software development division.",
+      "Managed staging deployments by promoting build artifacts to Nexus and deploying them to staging. Designed an AI agent-based QA workflow with GitHub Copilot Agent Mode and multiple MCP servers to verify data across legacy and cloud-native systems; worked on the sky-mpo microservices platform on OpenShift with Istio, GitHub Actions CI/CD, and Helm deployments.",
     upcoming: false,
   },
 ];

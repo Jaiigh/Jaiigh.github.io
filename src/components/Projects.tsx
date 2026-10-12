@@ -21,11 +21,11 @@ const PROJECTS: ProjectItem[] = [
     tech: ["Python", "FastAPI", "React", "ML"],
   },
   {
-    name: "A2A Agent Platform",
-    tag: "BotNoi Group — Production",
+    name: "ClearBid AI",
+    tag: "CDG Hackathon 2026 — 2nd Runner-Up",
     description:
-      "Internal AI workflow builder enabling teams to compose multi-agent pipelines without code. Designed the orchestration layer and the agent-to-agent communication protocol.",
-    tech: ["LangChain", "FastAPI", "React", "Docker"],
+      "Built a procurement intelligence copilot for Thai government officers to find relevant historical TORs, generate evidence-backed drafts, and trace every requirement to its source. Created the Collect-Draft-Guard workflow and presented the product strategy, prototype, business model, and implementation roadmap.",
+    tech: ["AI Agents", "MCP", "LLMs", "Product Strategy"],
   },
   {
     name: "Larngear Camp",

@@ -53,7 +53,7 @@ const About: React.FC = () => {
       const gpaEl = sectionRef.current!.querySelector(".gpa-counter");
       const counter = { val: 0 };
       gsap.to(counter, {
-        val: 3.31,
+        val: 3.3,
         duration: 1.5,
         ease: "power2.out",
         scrollTrigger: {
@@ -78,23 +78,6 @@ const About: React.FC = () => {
         },
       });
 
-      // Stat card parallax — left column vs right column
-      const statTrigger = {
-        trigger: sectionRef.current,
-        start: "top bottom",
-        end: "bottom top",
-        scrub: true,
-      };
-      gsap.to(".anim-stat-odd", {
-        yPercent: -12,
-        ease: "none",
-        scrollTrigger: statTrigger,
-      });
-      gsap.to(".anim-stat-even", {
-        yPercent: -8,
-        ease: "none",
-        scrollTrigger: statTrigger,
-      });
     }, sectionRef);
     return () => ctx.revert();
   }, []);
@@ -142,7 +125,7 @@ const About: React.FC = () => {
               0.00
             </div>
             <div className="font-mono text-muted text-xs uppercase tracking-widest mt-2">
-              GPA
+              GPAX
             </div>
           </div>
 
@@ -157,7 +140,7 @@ const About: React.FC = () => {
 
           <div className="anim-card anim-stat-odd border border-border p-6">
             <div className="font-display text-foreground text-2xl leading-tight">
-              IELTS 8
+              IELTS 7.5
             </div>
             <div className="font-mono text-muted text-xs uppercase tracking-widest mt-2">
               English
