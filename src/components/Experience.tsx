@@ -38,6 +38,14 @@ const EXPERIENCES: ExperienceItem[] = [
       "Managed staging deployments by promoting build artifacts to Nexus and deploying them to staging. Designed an AI agent-based QA workflow with GitHub Copilot Agent Mode and multiple MCP servers to verify data across legacy and cloud-native systems; worked on the sky-mpo microservices platform on OpenShift with Istio, GitHub Actions CI/CD, and Helm deployments.",
     upcoming: false,
   },
+  {
+    company: "InnovestX",
+    role: "Cybersecurity Intern",
+    period: "January 2027 - April 2027",
+    description:
+      "Upcoming cybersecurity internship focused on gaining practical experience in protecting systems and supporting security operations.",
+    upcoming: true,
+  },
 ];
 
 const Experience: React.FC = () => {
